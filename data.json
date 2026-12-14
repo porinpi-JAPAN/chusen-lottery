@@ -74,18 +74,6 @@
     },
     {
       "applied": false,
-      "category": "pokeca",
-      "end": "2026-12-07T16:59:00+09:00",
-      "hot": true,
-      "method": "ポケモンセンターオンラインで応募",
-      "note": "30周年記念商品の追加抽選（4回目）。当選発表：BOX 12/16 15時以降・デッキセット 12/16 17時以降・FUTURISTIC BOX 12/17 15時以降。購入期間：12/21 16:59まで（FUTURISTIC BOXは12/22 16:59まで）。プレイヤーズクラブ本人認証済み枠／本人未認証枠のいずれか1つに応募、当選数の大半は本人認証済み枠。BOX 7,200円・FUTURISTIC BOX 27,500円。公式のお知らせ（11/27発表）で確認済み",
-      "shop": "ポケモンセンターオンライン",
-      "start": "2026-12-01T14:00:00+09:00",
-      "title": "「30th CELEBRATION」BOX／プレミアムデッキセット エーフィ・ブラッキー／FUTURISTIC BOX（追加抽選・4回目）",
-      "url": "https://www.pokemoncenter-online.com/"
-    },
-    {
-      "applied": false,
       "category": "chiikawa",
       "end": "2026-12-12T18:00:00+09:00",
       "hot": false,
@@ -131,18 +119,6 @@
       "start": "2026-12-03T17:00:00+09:00",
       "title": "「30th CELEBRATION」BOX",
       "url": "https://myca.dmm.com"
-    },
-    {
-      "applied": false,
-      "category": "pokeca",
-      "end": "2026-12-07T23:59:00+09:00",
-      "hot": true,
-      "method": "BASEの商品ページから応募（二次情報）",
-      "note": "27,500円。応募時に決済、落選は返金。12/2〜12/7に同ショップで送料除く3,000円以上の購入実績が必要（満たさない当選は取消）。当選発表は12/27 20:00以降、12月下旬発送予定。応募前に公式で条件を確認してください",
-      "shop": "トレカショップ「DANDAN」BASE店",
-      "start": "2026-12-03T00:00:00+09:00",
-      "title": "「30th CELEBRATION FUTURISTIC BOX」",
-      "url": ""
     },
     {
       "applied": false,
@@ -313,5 +289,5 @@
       "url": "https://kawaiicharacter.com/goods/chiikawa-land-december-entry-lottery/"
     }
   ],
-  "updatedAt": "2026-12-13T09:48:06+09:00"
+  "updatedAt": "2026-12-14T09:48:04+09:00"
 }
