@@ -75,18 +75,6 @@
     {
       "applied": false,
       "category": "pokeca",
-      "end": "2026-12-14T09:59:00+09:00",
-      "hot": true,
-      "method": "楽天ブックスで応募（楽天会員・住所登録必須・1世帯1名・クレジットカードのみ・二次情報）",
-      "note": "対象は30th CELEBRATION BOX／30th CELEBRATION カードセット9種／ハドウシーカー／ストームエメラルダ／ニンジャスピナー／ムニキスゼロ／スペシャルデッキセットMEGAほか。複数応募しても当選は1商品のみ。当選者購入期間は12/25 10:00〜12/29 23:59。応募前に公式で条件を確認してください",
-      "shop": "楽天ブックス",
-      "start": "2026-12-11T10:00:00+09:00",
-      "title": "「30th CELEBRATION」BOX／「30th CELEBRATION カードセット」ほか",
-      "url": "https://mikeco-room.com/hadoseeker-lottery/"
-    },
-    {
-      "applied": false,
-      "category": "pokeca",
       "end": "2026-12-16T23:59:00+09:00",
       "hot": true,
       "method": "イオンスタイルオンラインで応募（会員限定・同一名義のイオンカード払い限定・二次情報）",
@@ -174,8 +162,8 @@
       "end": "2026-12-25T21:00:00+09:00",
       "hot": true,
       "method": "X（フォロー＆リポスト）で応募（店頭受取・二次情報）",
-      "note": "大阪・オタロード店。受付開始日・当選発表・購入期間は未確認。応募前に公式Xで条件を確認してください",
-      "shop": "サポートチャンス オタロード店",
+      "note": "大阪2店。Xフォロー＆リポスト＋コメント「サポチャン」。締切は12/25 21:00（本店は20:00表記の二次情報あり）、当選発表12/26 19:00、購入は店頭か郵送。応募前に公式Xで条件を確認してください（mikeco-room・chusen-master 12/21）",
+      "shop": "サポートチャンス オタロード店・大阪日本橋本店",
       "start": null,
       "title": "「30th CELEBRATION」",
       "url": "https://mikeco-room.com/resale-30thcelebration/"
@@ -335,7 +323,43 @@
       "start": "2026-12-18T13:00:00+09:00",
       "title": "「ハドウシーカー」／「30th CELEBRATION」ほか",
       "url": "https://mikeco-room.com/resale-30thcelebration/"
+    },
+    {
+      "applied": false,
+      "category": "pokeca",
+      "end": "2026-12-23T20:05:00+09:00",
+      "hot": true,
+      "method": "LivePocketで応募（店頭掲示QRコードから・店頭受取・二次情報）",
+      "note": "12月再販分。1人1回まで、過去に購入権当選・購入済みの方は応募不可。当選後はマイナンバーカード提示が必要、新規の方は300円以上のレシートが必要とされています。応募前に公式の告知で条件を確認してください（chusen-master 12/20更新）",
+      "shop": "イエローサブマリン各店",
+      "start": "2026-12-20T09:00:00+09:00",
+      "title": "「30th CELEBRATION」",
+      "url": "https://chusen-master.com/stores/yellowsubmarine.html"
+    },
+    {
+      "applied": false,
+      "category": "pokeca",
+      "end": "2026-12-23T23:59:00+09:00",
+      "hot": true,
+      "method": "ドラゴンスターメンバーサービスで応募（店頭受取・二次情報）",
+      "note": "大阪（日本橋本店・2号店・3号店・なんばなんさん通り・オタロード中央・くずはモール・ららぽーと堺・泉佐野ほか）・京都など各店ごとの抽選。当選発表・購入期間は各店の告知で確認してください。受付開始日未確認（pokeso 12/21更新）",
+      "shop": "ドラゴンスター各店",
+      "start": null,
+      "title": "「30th CELEBRATION」",
+      "url": "https://pokeso.jp/en/tcg/shop/dragon-star"
+    },
+    {
+      "applied": false,
+      "category": "chiikawa",
+      "end": "2027-01-10T20:00:00+09:00",
+      "hot": false,
+      "method": "ちいかわもぐもぐ本舗 LINE公式アカウントで先着申込（各日の前日20:00〜・二次情報）",
+      "note": "年末年始12/25〜2027/1/11は京都伏見・川越・小樽とも平日含め毎日デジタルチケット制。12/25入店分は12/24 20:00〜受付、以降各日の前日20:00〜。詳細は公式LINE・公式サイトで確認してください（chiifan 12/8更新、二次情報）",
+      "shop": "ちいかわもぐもぐ本舗 京都伏見店ほか",
+      "start": "2026-12-24T20:00:00+09:00",
+      "title": "年末年始 入店デジタルチケット先着（12/25〜1/11入店分）",
+      "url": "https://chiifan.com/articles/685.html"
     }
   ],
-  "updatedAt": "2026-12-20T09:47:00+09:00"
+  "updatedAt": "2026-12-21T09:47:00+09:00"
 }
