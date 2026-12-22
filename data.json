@@ -342,9 +342,9 @@
       "end": "2026-12-23T23:59:00+09:00",
       "hot": true,
       "method": "ドラゴンスターメンバーサービスで応募（店頭受取・二次情報）",
-      "note": "大阪（日本橋本店・2号店・3号店・なんばなんさん通り・オタロード中央・くずはモール・ららぽーと堺・泉佐野ほか）・京都など各店ごとの抽選。当選発表・購入期間は各店の告知で確認してください。受付開始日未確認（pokeso 12/21更新）",
+      "note": "大阪（日本橋本店・2号店・3号店・なんばなんさん通り・オタロード中央・くずはモール・ららぽーと堺・泉佐野ほか）・京都など各店ごとの抽選。受付は12/20 22:00〜、当選発表12/25予定。購入期間は各店の告知で確認してください（pokeso 12/21更新、mikeco-room）",
       "shop": "ドラゴンスター各店",
-      "start": null,
+      "start": "2026-12-20T22:00:00+09:00",
       "title": "「30th CELEBRATION」",
       "url": "https://pokeso.jp/en/tcg/shop/dragon-star"
     },
@@ -359,7 +359,55 @@
       "start": "2026-12-24T20:00:00+09:00",
       "title": "年末年始 入店デジタルチケット先着（12/25〜1/11入店分）",
       "url": "https://chiifan.com/articles/685.html"
+    },
+    {
+      "applied": false,
+      "category": "pokeca",
+      "end": "2026-12-21T22:00:00+09:00",
+      "hot": true,
+      "method": "LivePocketで応募（店頭受取・二次情報）",
+      "note": "京都店。20パック 7,200円（税込・外箱なし）。当選発表12/22〜24・購入12/27〜28。購入時は当選バーコードと現住所記載の顔写真付き本人確認書類の原本が必要（学生証不可）。応募前に公式の告知で条件を確認してください（tcg-m 12/21）",
+      "shop": "古本市場 桂店",
+      "start": "2026-12-20T00:00:00+09:00",
+      "title": "「30th CELEBRATION」",
+      "url": "https://tcg-m.com/ja/pokemon/journal/m6a-where-to-buy-20261025/"
+    },
+    {
+      "applied": false,
+      "category": "pokeca",
+      "end": "2026-12-25T23:59:00+09:00",
+      "hot": true,
+      "method": "Web（抽選ロトボックス）で応募（二次情報）",
+      "note": "大阪店。1BOX・シュリンク付き。当選発表12/26予定（応募結果確認ページで確認・通知なし）。応募前に公式の告知で条件を確認してください（pokeca-zanmai 12/21・chusen-master 12/22）",
+      "shop": "カードボックス オーサカ店",
+      "start": "2026-12-21T00:00:00+09:00",
+      "title": "「30th CELEBRATION」",
+      "url": "https://chusen-master.com/articles/30th-celebration-lottery.html"
+    },
+    {
+      "applied": false,
+      "category": "pokeca",
+      "end": "2026-12-27T23:59:00+09:00",
+      "hot": true,
+      "method": "店頭から応募（DMMマイカアプリ必須・店頭受取・二次情報）",
+      "note": "大阪・なんば店。「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」1セット。当選発表12/30（店頭・X）。受付開始日・締切時刻は未確認（12/27まで）。応募前に公式の告知で条件を確認してください（mikeco-room・pokeca-zanmai 12/21）",
+      "shop": "NカードLOOP なんば店",
+      "start": null,
+      "title": "「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」",
+      "url": "https://mikeco-room.com/resale-30thcelebration/"
+    },
+    {
+      "applied": false,
+      "category": "chiikawa",
+      "end": "2027-01-30T20:00:00+09:00",
+      "hot": false,
+      "method": "ちいかわもぐもぐ本舗 LINE公式アカウントで先着申込（各日の前日20:00〜・二次情報）",
+      "note": "2027/1/4〜1/31入店分は事前入店チケット制（先着デジタルチケット・1人1枚）。各入店日の前日20:00〜受付（初回は1/3 20:00〜）。もぐもぐ本舗本体の予約とは別枠。詳細は公式LINE・公式サイトで確認してください（chiikawa-hub 12/21、二次情報）",
+      "shop": "ちいかわベビーカステラ 京都錦店",
+      "start": "2027-01-03T20:00:00+09:00",
+      "title": "ちいかわベビーカステラ 京都錦店 入店デジタルチケット先着（2027/1/4〜1/31入店分）",
+      "url": "https://chiikawa-hub.com/en/news/2026-12-japan-winter-trip-chiikawa-guide"
     }
   ],
-  "updatedAt": "2026-12-21T09:47:00+09:00"
+  "updatedAt": "2026-12-22T09:47:00+09:00"
 }
