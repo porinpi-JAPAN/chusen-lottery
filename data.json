@@ -75,18 +75,6 @@
     {
       "applied": false,
       "category": "pokeca",
-      "end": "2026-12-16T23:59:00+09:00",
-      "hot": true,
-      "method": "イオンスタイルオンラインで応募（会員限定・同一名義のイオンカード払い限定・二次情報）",
-      "note": "再販分。30th CELEBRATION 20パックセット7,194円（税込）・スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー5,500円（税込）、各お一人様1点限り・1商品につき1回限り（1世帯・同一住所）。当選発表12/23 12:00頃（当選者のみメール）・購入12/23 12:00〜12/24 23:59・2027/1/15以降順次出荷予定。応募前に公式で条件を確認してください",
-      "shop": "イオンスタイルオンライン",
-      "start": "2026-12-15T11:00:00+09:00",
-      "title": "「30th CELEBRATION」／「スペシャルデッキセットMEGA」（再販）",
-      "url": "https://mikeco-room.com/resale-30thcelebration/"
-    },
-    {
-      "applied": false,
-      "category": "pokeca",
       "end": "2026-12-20T21:00:00+09:00",
       "hot": true,
       "method": "店頭から応募（DMMマイカアプリ必須・店頭受取・二次情報）",
@@ -107,30 +95,6 @@
       "start": "2026-12-15T12:00:00+09:00",
       "title": "「30th CELEBRATION」（再販）",
       "url": "https://livepocket.jp/e/4b2ri"
-    },
-    {
-      "applied": false,
-      "category": "pokeca",
-      "end": "2026-12-16T23:59:00+09:00",
-      "hot": true,
-      "method": "ドラゴンスター通販サイトで応募（オンライン・二次情報）",
-      "note": "本日12/16締切。当選発表12/17予定・購入12/17〜12/23。受付開始日未確認。応募前に公式で条件を確認してください",
-      "shop": "ドラゴンスター通販",
-      "start": null,
-      "title": "「30th CELEBRATION」",
-      "url": "https://mikeco-room.com/resale-30thcelebration/"
-    },
-    {
-      "applied": false,
-      "category": "pokeca",
-      "end": "2026-12-16T22:00:00+09:00",
-      "hot": true,
-      "method": "LivePocketで応募（店頭受取・二次情報）",
-      "note": "各店1BOX 7,216円。12/16 22:00締切（富田林店は二次情報で確認）。当選発表・購入期間は各店の告知で確認してください。受付開始日未確認",
-      "shop": "古本市場 富田林店・鶴見店",
-      "start": null,
-      "title": "「30th CELEBRATION」",
-      "url": "https://pokeso.jp/en/tcg/shop/furuhon-ichiba"
     },
     {
       "applied": false,
@@ -407,7 +371,31 @@
       "start": "2027-01-03T20:00:00+09:00",
       "title": "ちいかわベビーカステラ 京都錦店 入店デジタルチケット先着（2027/1/4〜1/31入店分）",
       "url": "https://chiikawa-hub.com/en/news/2026-12-japan-winter-trip-chiikawa-guide"
+    },
+    {
+      "applied": false,
+      "category": "pokeca",
+      "end": "2026-12-23T23:59:00+09:00",
+      "hot": true,
+      "method": "LivePocketで応募（店頭受取・二次情報）",
+      "note": "再入荷分。なんば店・オタロード店・京都店（ほか名古屋大須・広島も同期間）。1BOX。当選発表12/25まで予定（LivePocket、当落通知が届かない場合は落選）。応募前に公式の告知で条件を確認してください（pokeca-zanmai 12/23）",
+      "shop": "GIRAFULL なんば店・オタロード店・京都店",
+      "start": "2026-12-22T12:00:00+09:00",
+      "title": "「30th CELEBRATION」（再入荷分）",
+      "url": "https://www.pokeca-zanmai.jp/lottery-list/"
+    },
+    {
+      "applied": false,
+      "category": "pokeca",
+      "end": "2026-12-23T23:59:00+09:00",
+      "hot": true,
+      "method": "X（フォロー＆リポスト）で応募（店頭受取・二次情報）",
+      "note": "大阪2店。20パック。当選発表12/24予定（当選者へX DM）。締切時刻は二次情報で未記載のため23:59とした。応募前に公式Xで条件を確認してください（pokeca-zanmai 12/23）",
+      "shop": "カードラボ なんば店・オタロード本店",
+      "start": "2026-12-22T00:00:00+09:00",
+      "title": "「30th CELEBRATION」",
+      "url": "https://www.pokeca-zanmai.jp/lottery-list/"
     }
   ],
-  "updatedAt": "2026-12-22T09:47:00+09:00"
+  "updatedAt": "2026-12-23T09:47:00+09:00"
 }
